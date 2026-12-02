@@ -1,0 +1,70 @@
+{
+  "_": "Written by `ci-video narrate`. Records which line each mp3 is a read of, in which voice, on which engine, at what prosody — so a later edit to any of those can be detected instead of silently keeping the old recording. Commit this with the mp3s.",
+  "engine": "edge",
+  "voice": "en-GB-SoniaNeural",
+  "scenes": {
+    "benchmark-complete": {
+      "text": "A benchmark finishes on the Ollama host you selected, with the result saved for comparison.",
+      "seconds": 6.113,
+      "prosody": {
+        "rate": "-3%",
+        "pitch": "+0Hz",
+        "volume": "+0%"
+      }
+    },
+    "pick-a-prompt": {
+      "text": "Pick a prompt, edit it, and run that exact text against the selected models.",
+      "seconds": 5.33,
+      "prosody": {
+        "rate": "-3%",
+        "pitch": "+0Hz",
+        "volume": "+0%"
+      }
+    },
+    "system-specs": {
+      "text": "Every result records the processor, memory, and graphics hardware behind the run.",
+      "seconds": 5.602,
+      "prosody": {
+        "rate": "-3%",
+        "pitch": "+0Hz",
+        "volume": "+0%"
+      }
+    },
+    "response-compare": {
+      "text": "Speed is only half the question. Compare what each model actually wrote.",
+      "seconds": 5.053,
+      "prosody": {
+        "rate": "-3%",
+        "pitch": "+0Hz",
+        "volume": "+0%"
+      }
+    },
+    "model-intelligence": {
+      "text": "Use the intelligence table as context before you download another model.",
+      "seconds": 4.763,
+      "prosody": {
+        "rate": "-3%",
+        "pitch": "+0Hz",
+        "volume": "+0%"
+      }
+    },
+    "recap": {
+      "text": "Selected models run through Ollama, and the results live in a local SQLite file.",
+      "seconds": 5.77,
+      "prosody": {
+        "rate": "-5%",
+        "pitch": "-1Hz",
+        "volume": "+0%"
+      }
+    },
+    "close": {
+      "text": "Benchmark before you commit with Local Bench. Visit ci dot computer. UnCloud your life.",
+      "seconds": 7.459,
+      "prosody": {
+        "rate": "-8%",
+        "pitch": "-2Hz",
+        "volume": "+0%"
+      }
+    }
+  }
+}
