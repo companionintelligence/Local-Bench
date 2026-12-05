@@ -38,6 +38,7 @@ edit the `intelligenceIndex` values there to override the scores.
 | qwen3:32b | 20GB | 40K | Text | 15 |
 | qwen3-vl:30b | 20GB | 256K | Text, Image | — |
 | qwen3-vl:32b | 21GB | 256K | Text, Image | — |
+| qwen4:35b-a3b | 37GB | 1M | Text, Image | — |
 | deepseek-r1:70b | 43GB | 128K | Text | 20 |
 | llama3.1:70b | 43GB | 128K | Text | 16 |
 | gpt-oss:120b | 65GB | 128K | Text | 33 |
