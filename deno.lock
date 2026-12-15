@@ -4,11 +4,11 @@
     "npm:@types/axios@~0.9.36": "0.9.36",
     "npm:@types/jest@30": "30.0.0",
     "npm:@types/node@^24.10.1": "24.13.3",
-    "npm:axios@^1.13.2": "1.19.0",
-    "npm:jest@30.2.0": "30.2.0_@types+node@24.13.3_ts-node@10.9.2__@types+node@24.13.3__typescript@5.9.3",
-    "npm:jest@^30.2.0": "30.2.0_@types+node@24.13.3_ts-node@10.9.2__@types+node@24.13.3__typescript@5.9.3",
-    "npm:systeminformation@^5.27.11": "5.33.1",
-    "npm:ts-jest@^29.4.5": "29.4.12_@babel+core@7.29.7_jest@30.2.0__@types+node@24.13.3__ts-node@10.9.2___@types+node@24.13.3___typescript@5.9.3_typescript@5.9.3_@types+node@24.13.3_ts-node@10.9.2__@types+node@24.13.3__typescript@5.9.3",
+    "npm:axios@^1.22.0": "1.22.0",
+    "npm:jest@30.2.0": "30.2.0_@types+node@24.13.3_ts-node@10.9.2",
+    "npm:jest@^30.2.0": "30.2.0_@types+node@24.13.3_ts-node@10.9.2",
+    "npm:systeminformation@^5.33.34": "5.33.34",
+    "npm:ts-jest@^29.4.5": "29.4.12_@babel+core@7.29.7_jest@30.2.0_typescript@5.9.3_@types+node@24.13.3_ts-node@10.9.2",
     "npm:ts-node@^10.9.2": "10.9.2_@types+node@24.13.3_typescript@5.9.3",
     "npm:typescript@5.9.3": "5.9.3",
     "npm:typescript@^5.9.3": "5.9.3"
@@ -311,23 +311,23 @@
     "@jest/console@30.2.0": {
       "integrity": "sha512-+O1ifRjkvYIkBqASKWgLxrpEhQAAE7hY77ALLUufSk5717KfOShg6IbqLmdsLMPdUiFvA2kTs0R7YZy+l0IzZQ==",
       "dependencies": [
-        "@jest/types@30.2.0",
+        "@jest/types",
         "@types/node",
         "chalk",
-        "jest-message-util@30.2.0",
-        "jest-util@30.2.0",
+        "jest-message-util",
+        "jest-util",
         "slash"
       ]
     },
-    "@jest/core@30.2.0_ts-node@10.9.2__@types+node@24.13.3__typescript@5.9.3": {
+    "@jest/core@30.2.0_ts-node@10.9.2": {
       "integrity": "sha512-03W6IhuhjqTlpzh/ojut/pDB2LPRygyWX8ExpgHtQA8H/3K7+1vKmcINx5UzeOX1se6YEsBsOHQ1CRzf3fOwTQ==",
       "dependencies": [
         "@jest/console",
-        "@jest/pattern@30.0.1",
+        "@jest/pattern",
         "@jest/reporters",
         "@jest/test-result",
         "@jest/transform",
-        "@jest/types@30.2.0",
+        "@jest/types",
         "@types/node",
         "ansi-escapes",
         "chalk",
@@ -337,14 +337,14 @@
         "jest-changed-files",
         "jest-config",
         "jest-haste-map",
-        "jest-message-util@30.2.0",
-        "jest-regex-util@30.0.1",
+        "jest-message-util",
+        "jest-regex-util",
         "jest-resolve",
         "jest-resolve-dependencies",
         "jest-runner",
         "jest-runtime",
         "jest-snapshot",
-        "jest-util@30.2.0",
+        "jest-util",
         "jest-validate",
         "jest-watcher",
         "micromatch",
@@ -355,16 +355,13 @@
     "@jest/diff-sequences@30.0.1": {
       "integrity": "sha512-n5H8QLDJ47QqbCNn5SuFjCRDrOLEZ0h8vAHCK5RL9Ls7Xa8AQLa/YxAc9UjFqoEDM48muwtBGjtMY5cr0PLDCw=="
     },
-    "@jest/diff-sequences@30.4.0": {
-      "integrity": "sha512-zOpzlfUs45l6u7jm39qr87JCHUDsaeCtvL+kQe/Vn9jSnRB4/5IPXISm0h9I1vZW/o00Kn4UTJ2MOlhnUGwv3g=="
-    },
     "@jest/environment@30.2.0": {
       "integrity": "sha512-/QPTL7OBJQ5ac09UDRa3EQes4gt1FTEG/8jZ/4v5IVzx+Cv7dLxlVIvfvSVRiiX2drWyXeBjkMSR8hvOWSog5g==",
       "dependencies": [
         "@jest/fake-timers",
-        "@jest/types@30.2.0",
+        "@jest/types",
         "@types/node",
-        "jest-mock@30.2.0"
+        "jest-mock"
       ]
     },
     "@jest/expect-utils@30.2.0": {
@@ -373,28 +370,22 @@
         "@jest/get-type"
       ]
     },
-    "@jest/expect-utils@30.4.1": {
-      "integrity": "sha512-ZBn5CglH8fBsQsvs4VWNzD4aWfUYks+IdOOQU3MEK71ol/BcVm+P+rtb1KpiFBpSWSCE27uOahyyf1vfqOVbcQ==",
-      "dependencies": [
-        "@jest/get-type"
-      ]
-    },
     "@jest/expect@30.2.0": {
       "integrity": "sha512-V9yxQK5erfzx99Sf+7LbhBwNWEZ9eZay8qQ9+JSC0TrMR1pMDHLMY+BnVPacWU6Jamrh252/IKo4F1Xn/zfiqA==",
       "dependencies": [
-        "expect@30.2.0",
+        "expect",
         "jest-snapshot"
       ]
     },
     "@jest/fake-timers@30.2.0": {
       "integrity": "sha512-HI3tRLjRxAbBy0VO8dqqm7Hb2mIa8d5bg/NJkyQcOk7V118ObQML8RC5luTF/Zsg4474a+gDvhce7eTnP4GhYw==",
       "dependencies": [
-        "@jest/types@30.2.0",
+        "@jest/types",
         "@sinonjs/fake-timers",
         "@types/node",
-        "jest-message-util@30.2.0",
-        "jest-mock@30.2.0",
-        "jest-util@30.2.0"
+        "jest-message-util",
+        "jest-mock",
+        "jest-util"
       ]
     },
     "@jest/get-type@30.1.0": {
@@ -405,22 +396,15 @@
       "dependencies": [
         "@jest/environment",
         "@jest/expect",
-        "@jest/types@30.2.0",
-        "jest-mock@30.2.0"
+        "@jest/types",
+        "jest-mock"
       ]
     },
     "@jest/pattern@30.0.1": {
       "integrity": "sha512-gWp7NfQW27LaBQz3TITS8L7ZCQ0TLvtmI//4OwlQRx4rnWxcPNIYjxZpDcN4+UlGxgm3jS5QPz8IPTCkb59wZA==",
       "dependencies": [
         "@types/node",
-        "jest-regex-util@30.0.1"
-      ]
-    },
-    "@jest/pattern@30.4.0": {
-      "integrity": "sha512-RAWn3+f9u8BsHijKJ71uHcFp6vmyEt6VvoWXkl6hKF3qVIuWNmudVjg12DlBPGup/frIl5UcUlH5HfEuvHpEXg==",
-      "dependencies": [
-        "@types/node",
-        "jest-regex-util@30.4.0"
+        "jest-regex-util"
       ]
     },
     "@jest/reporters@30.2.0": {
@@ -430,7 +414,7 @@
         "@jest/console",
         "@jest/test-result",
         "@jest/transform",
-        "@jest/types@30.2.0",
+        "@jest/types",
         "@jridgewell/trace-mapping@0.3.31",
         "@types/node",
         "chalk",
@@ -443,8 +427,8 @@
         "istanbul-lib-report",
         "istanbul-lib-source-maps",
         "istanbul-reports",
-        "jest-message-util@30.2.0",
-        "jest-util@30.2.0",
+        "jest-message-util",
+        "jest-util",
         "jest-worker",
         "slash",
         "string-length",
@@ -466,7 +450,7 @@
     "@jest/snapshot-utils@30.2.0": {
       "integrity": "sha512-0aVxM3RH6DaiLcjj/b0KrIBZhSX1373Xci4l3cW5xiUWPctZ59zQ7jj4rqcJQ/Z8JuN/4wX3FpJSa3RssVvCug==",
       "dependencies": [
-        "@jest/types@30.2.0",
+        "@jest/types",
         "chalk",
         "graceful-fs",
         "natural-compare"
@@ -484,7 +468,7 @@
       "integrity": "sha512-RF+Z+0CCHkARz5HT9mcQCBulb1wgCP3FBvl9VFokMX27acKphwyQsNuWH3c+ojd1LeWBLoTYoxF0zm6S/66mjg==",
       "dependencies": [
         "@jest/console",
-        "@jest/types@30.2.0",
+        "@jest/types",
         "@types/istanbul-lib-coverage",
         "collect-v8-coverage"
       ]
@@ -502,7 +486,7 @@
       "integrity": "sha512-XsauDV82o5qXbhalKxD7p4TZYYdwcaEXC77PPD2HixEFF+6YGppjrAAQurTl2ECWcEomHBMMNS9AH3kcCFx8jA==",
       "dependencies": [
         "@babel/core",
-        "@jest/types@30.2.0",
+        "@jest/types",
         "@jridgewell/trace-mapping@0.3.31",
         "babel-plugin-istanbul",
         "chalk",
@@ -510,8 +494,8 @@
         "fast-json-stable-stringify",
         "graceful-fs",
         "jest-haste-map",
-        "jest-regex-util@30.0.1",
-        "jest-util@30.2.0",
+        "jest-regex-util",
+        "jest-util",
         "micromatch",
         "pirates",
         "slash",
@@ -521,20 +505,8 @@
     "@jest/types@30.2.0": {
       "integrity": "sha512-H9xg1/sfVvyfU7o3zMfBEjQ1gcsdeTMgqHoYdN79tuLqfTtuu7WckRA1R5whDwOzxaZAeMKTYWqP+WCAi0CHsg==",
       "dependencies": [
-        "@jest/pattern@30.0.1",
+        "@jest/pattern",
         "@jest/schemas@30.0.5",
-        "@types/istanbul-lib-coverage",
-        "@types/istanbul-reports",
-        "@types/node",
-        "@types/yargs",
-        "chalk"
-      ]
-    },
-    "@jest/types@30.4.1": {
-      "integrity": "sha512-f1x/vJXIfjOlEmejYpbkbgw1gOqpPECwMvMEtBqe47j7H2Hg8h8w3o3ikhSXq3MI15kg+oQ0exWO0uCtTNJLoQ==",
-      "dependencies": [
-        "@jest/pattern@30.4.0",
-        "@jest/schemas@30.4.1",
         "@types/istanbul-lib-coverage",
         "@types/istanbul-reports",
         "@types/node",
@@ -673,7 +645,7 @@
     "@types/jest@30.0.0": {
       "integrity": "sha512-XTYugzhuwqWjws0CVz8QpM36+T+Dz5mTEBKhNs/esGLnCIlGdRy+Dq78NRjd7ls7r8BC8ZRMOrKlkO1hU0JOwA==",
       "dependencies": [
-        "expect@30.4.1",
+        "expect",
         "pretty-format@30.4.1"
       ]
     },
@@ -871,13 +843,12 @@
     "asynckit@0.4.0": {
       "integrity": "sha512-Oei9OH4tRh0YqU3GxhX79dM/mwVgvbZJaSNaRk+bshkj0S5cfHcgYakreBjrHwatXKbz+IoIdYLxrKim2MjW0Q=="
     },
-    "axios@1.19.0": {
-      "integrity": "sha512-ht/iuYZXEjFxLH/Hkezgd7m6JKlHHXEUSneaDz8uZe1Gj5QZtCnpyDsckvAiEnT89OEbCLmnte4R4sn7P0EKFw==",
+    "axios@1.22.0": {
+      "integrity": "sha512-lVasoE0YvI6ep7jo1dAsukB7lV6VO7uqQZv03ylIc4g7Y2Vamnl0Fim+EBPgp24gUPgqbDXRAMvynAW4KK119g==",
       "dependencies": [
         "follow-redirects",
         "form-data",
-        "https-proxy-agent",
-        "proxy-from-env"
+        "https-proxy-agent"
       ]
     },
     "babel-jest@30.2.0_@babel+core@7.29.7": {
@@ -1172,23 +1143,12 @@
     "expect@30.2.0": {
       "integrity": "sha512-u/feCi0GPsI+988gU2FLcsHyAHTU0MX1Wg68NhAnN7z/+C5wqG+CY8J53N9ioe8RXgaoz0nBR/TYMf3AycUuPw==",
       "dependencies": [
-        "@jest/expect-utils@30.2.0",
+        "@jest/expect-utils",
         "@jest/get-type",
-        "jest-matcher-utils@30.2.0",
-        "jest-message-util@30.2.0",
-        "jest-mock@30.2.0",
-        "jest-util@30.2.0"
-      ]
-    },
-    "expect@30.4.1": {
-      "integrity": "sha512-PMARsyh/JtqC20HoGqlFcIlQAyqUtW4PlI1rup1uhYJtKuwAjbvWi3GQMAn+STdHum/dk8xrKfUM1+5SAwpolA==",
-      "dependencies": [
-        "@jest/expect-utils@30.4.1",
-        "@jest/get-type",
-        "jest-matcher-utils@30.4.1",
-        "jest-message-util@30.4.1",
-        "jest-mock@30.4.1",
-        "jest-util@30.4.1"
+        "jest-matcher-utils",
+        "jest-message-util",
+        "jest-mock",
+        "jest-util"
       ]
     },
     "fast-json-stable-stringify@2.1.0": {
@@ -1213,8 +1173,8 @@
         "path-exists"
       ]
     },
-    "follow-redirects@1.16.0": {
-      "integrity": "sha512-y5rN/uOsadFT/JfYwhxRS5R7Qce+g3zG97+JrtFZlC9klX/W5hD7iiLzScI4nZqUS7DNUdhPgw4xI8W2LuXlUw=="
+    "follow-redirects@1.16.3": {
+      "integrity": "sha512-toOSoqN6d51Wjf1aOFJYcoVv1aND9rj/CwjLU0Vz40oDuSpWDayCeKe4JpL5NL0WdFvoOOCI3BRo69HahjbR1A=="
     },
     "foreground-child@3.3.1": {
       "integrity": "sha512-gIXjKqtFuWEgzFRJA9WCQeSJLZDjgJUOMCMzxtvFq/37KojM1BFGufqsCy0r4qSQmYLsZYMeyRqzIWOMup03sw==",
@@ -1223,8 +1183,8 @@
         "signal-exit@4.1.0"
       ]
     },
-    "form-data@4.0.6": {
-      "integrity": "sha512-vKatAh4SlVfgbv+YtmhiRjhEMJsYpsG1Y2rMQtR+SVSbytsSD1YGzDIcrAJmdFec88u/+VoGmxnl+80gL1tRCQ==",
+    "form-data@4.0.7": {
+      "integrity": "sha512-ih1mhUKO67ZUiadFzRnVmvt++G5h/Cvz2+NBUrxB9ll8z89J3sTnvxRWFXPNttCUE0+XYUnWm8zrBx2xJ89J5g==",
       "dependencies": [
         "asynckit",
         "combined-stream",
@@ -1442,7 +1402,7 @@
       "integrity": "sha512-L8lR1ChrRnSdfeOvTrwZMlnWV8G/LLjQ0nG9MBclwWZidA2N5FviRki0Bvh20WRMOX31/JYvzdqTJrk5oBdydQ==",
       "dependencies": [
         "execa",
-        "jest-util@30.2.0",
+        "jest-util",
         "p-limit@3.1.0"
       ]
     },
@@ -1452,18 +1412,18 @@
         "@jest/environment",
         "@jest/expect",
         "@jest/test-result",
-        "@jest/types@30.2.0",
+        "@jest/types",
         "@types/node",
         "chalk",
         "co",
         "dedent",
         "is-generator-fn",
         "jest-each",
-        "jest-matcher-utils@30.2.0",
-        "jest-message-util@30.2.0",
+        "jest-matcher-utils",
+        "jest-message-util",
         "jest-runtime",
         "jest-snapshot",
-        "jest-util@30.2.0",
+        "jest-util",
         "p-limit@3.1.0",
         "pretty-format@30.2.0",
         "pure-rand",
@@ -1471,30 +1431,30 @@
         "stack-utils"
       ]
     },
-    "jest-cli@30.2.0_@types+node@24.13.3_ts-node@10.9.2__@types+node@24.13.3__typescript@5.9.3": {
+    "jest-cli@30.2.0_@types+node@24.13.3_ts-node@10.9.2": {
       "integrity": "sha512-Os9ukIvADX/A9sLt6Zse3+nmHtHaE6hqOsjQtNiugFTbKRHYIYtZXNGNK9NChseXy7djFPjndX1tL0sCTlfpAA==",
       "dependencies": [
         "@jest/core",
         "@jest/test-result",
-        "@jest/types@30.2.0",
+        "@jest/types",
         "chalk",
         "exit-x",
         "import-local",
         "jest-config",
-        "jest-util@30.2.0",
+        "jest-util",
         "jest-validate",
         "yargs"
       ],
       "bin": true
     },
-    "jest-config@30.2.0_@types+node@24.13.3_ts-node@10.9.2__@types+node@24.13.3__typescript@5.9.3": {
+    "jest-config@30.2.0_@types+node@24.13.3_ts-node@10.9.2": {
       "integrity": "sha512-g4WkyzFQVWHtu6uqGmQR4CQxz/CH3yDSlhzXMWzNjDx843gYjReZnMRanjRCq5XZFuQrGDxgUaiYWE8BRfVckA==",
       "dependencies": [
         "@babel/core",
         "@jest/get-type",
-        "@jest/pattern@30.0.1",
+        "@jest/pattern",
         "@jest/test-sequencer",
-        "@jest/types@30.2.0",
+        "@jest/types",
         "@types/node",
         "babel-jest",
         "chalk",
@@ -1505,10 +1465,10 @@
         "jest-circus",
         "jest-docblock",
         "jest-environment-node",
-        "jest-regex-util@30.0.1",
+        "jest-regex-util",
         "jest-resolve",
         "jest-runner",
-        "jest-util@30.2.0",
+        "jest-util",
         "jest-validate",
         "micromatch",
         "parse-json",
@@ -1525,19 +1485,10 @@
     "jest-diff@30.2.0": {
       "integrity": "sha512-dQHFo3Pt4/NLlG5z4PxZ/3yZTZ1C7s9hveiOj+GCN+uT109NC2QgsoVZsVOAvbJ3RgKkvyLGXZV9+piDpWbm6A==",
       "dependencies": [
-        "@jest/diff-sequences@30.0.1",
+        "@jest/diff-sequences",
         "@jest/get-type",
         "chalk",
         "pretty-format@30.2.0"
-      ]
-    },
-    "jest-diff@30.4.1": {
-      "integrity": "sha512-CRpFK0RtLriVDGcPPAnR6HMVI8bSR2jnUIgralhauzYQZIb4RH9AtEInTuQr65LmmGggGcRT6HIASxwqsVsmlA==",
-      "dependencies": [
-        "@jest/diff-sequences@30.4.0",
-        "@jest/get-type",
-        "chalk",
-        "pretty-format@30.4.1"
       ]
     },
     "jest-docblock@30.2.0": {
@@ -1550,9 +1501,9 @@
       "integrity": "sha512-lpWlJlM7bCUf1mfmuqTA8+j2lNURW9eNafOy99knBM01i5CQeY5UH1vZjgT9071nDJac1M4XsbyI44oNOdhlDQ==",
       "dependencies": [
         "@jest/get-type",
-        "@jest/types@30.2.0",
+        "@jest/types",
         "chalk",
-        "jest-util@30.2.0",
+        "jest-util",
         "pretty-format@30.2.0"
       ]
     },
@@ -1561,23 +1512,23 @@
       "dependencies": [
         "@jest/environment",
         "@jest/fake-timers",
-        "@jest/types@30.2.0",
+        "@jest/types",
         "@types/node",
-        "jest-mock@30.2.0",
-        "jest-util@30.2.0",
+        "jest-mock",
+        "jest-util",
         "jest-validate"
       ]
     },
     "jest-haste-map@30.2.0": {
       "integrity": "sha512-sQA/jCb9kNt+neM0anSj6eZhLZUIhQgwDt7cPGjumgLM4rXsfb9kpnlacmvZz3Q5tb80nS+oG/if+NBKrHC+Xw==",
       "dependencies": [
-        "@jest/types@30.2.0",
+        "@jest/types",
         "@types/node",
         "anymatch",
         "fb-watchman",
         "graceful-fs",
-        "jest-regex-util@30.0.1",
-        "jest-util@30.2.0",
+        "jest-regex-util",
+        "jest-util",
         "jest-worker",
         "micromatch",
         "walker"
@@ -1598,24 +1549,15 @@
       "dependencies": [
         "@jest/get-type",
         "chalk",
-        "jest-diff@30.2.0",
+        "jest-diff",
         "pretty-format@30.2.0"
-      ]
-    },
-    "jest-matcher-utils@30.4.1": {
-      "integrity": "sha512-zvYfX5CaeEkFrrLS9suWe9rvJrm9J1Iv3ua8kIBv9GEPzcnsfBf0bob37la7s67fs0nlBC3EuvkOLnXQKxtx4A==",
-      "dependencies": [
-        "@jest/get-type",
-        "chalk",
-        "jest-diff@30.4.1",
-        "pretty-format@30.4.1"
       ]
     },
     "jest-message-util@30.2.0": {
       "integrity": "sha512-y4DKFLZ2y6DxTWD4cDe07RglV88ZiNEdlRfGtqahfbIjfsw1nMCPx49Uev4IA/hWn3sDKyAnSPwoYSsAEdcimw==",
       "dependencies": [
         "@babel/code-frame",
-        "@jest/types@30.2.0",
+        "@jest/types",
         "@types/stack-utils",
         "chalk",
         "graceful-fs",
@@ -1625,35 +1567,12 @@
         "stack-utils"
       ]
     },
-    "jest-message-util@30.4.1": {
-      "integrity": "sha512-kwCKIvq0MCW1HzLoGola9Te6JUdzgV0loyKJ3Qghrkz9i5/RRIHsL95BMQc2HBBhlBKC4j22K9p11TGHH8RBpQ==",
-      "dependencies": [
-        "@babel/code-frame",
-        "@jest/types@30.4.1",
-        "@types/stack-utils",
-        "chalk",
-        "graceful-fs",
-        "jest-util@30.4.1",
-        "picomatch@4.0.5",
-        "pretty-format@30.4.1",
-        "slash",
-        "stack-utils"
-      ]
-    },
     "jest-mock@30.2.0": {
       "integrity": "sha512-JNNNl2rj4b5ICpmAcq+WbLH83XswjPbjH4T7yvGzfAGCPh1rw+xVNbtk+FnRslvt9lkCcdn9i1oAoKUuFsOxRw==",
       "dependencies": [
-        "@jest/types@30.2.0",
+        "@jest/types",
         "@types/node",
-        "jest-util@30.2.0"
-      ]
-    },
-    "jest-mock@30.4.1": {
-      "integrity": "sha512-/i8SVb8/NSB7RfNi8gfqu8gxLV23KaL5EpAttyb9iz8qWRIqXRLflycz/32wXsYkOnaUlx8NAKnJYtpsmXUmfw==",
-      "dependencies": [
-        "@jest/types@30.4.1",
-        "@types/node",
-        "jest-util@30.4.1"
+        "jest-util"
       ]
     },
     "jest-pnp-resolver@1.2.3_jest-resolve@30.2.0": {
@@ -1668,13 +1587,10 @@
     "jest-regex-util@30.0.1": {
       "integrity": "sha512-jHEQgBXAgc+Gh4g0p3bCevgRCVRkB4VB70zhoAE48gxeSr1hfUOsM/C2WoJgVL7Eyg//hudYENbm3Ne+/dRVVA=="
     },
-    "jest-regex-util@30.4.0": {
-      "integrity": "sha512-mWlvLviKIgIQ8VCuM1xRdD0TWp3zlzionlmDBjuXVBs+VkmXq6FgW9T4Emr7oGz/Rk6feDCGyiugolcQEyp3mg=="
-    },
     "jest-resolve-dependencies@30.2.0": {
       "integrity": "sha512-xTOIGug/0RmIe3mmCqCT95yO0vj6JURrn1TKWlNbhiAefJRWINNPgwVkrVgt/YaerPzY3iItufd80v3lOrFJ2w==",
       "dependencies": [
-        "jest-regex-util@30.0.1",
+        "jest-regex-util",
         "jest-snapshot"
       ]
     },
@@ -1685,7 +1601,7 @@
         "graceful-fs",
         "jest-haste-map",
         "jest-pnp-resolver",
-        "jest-util@30.2.0",
+        "jest-util",
         "jest-validate",
         "slash",
         "unrs-resolver"
@@ -1698,7 +1614,7 @@
         "@jest/environment",
         "@jest/test-result",
         "@jest/transform",
-        "@jest/types@30.2.0",
+        "@jest/types",
         "@types/node",
         "chalk",
         "emittery",
@@ -1708,10 +1624,10 @@
         "jest-environment-node",
         "jest-haste-map",
         "jest-leak-detector",
-        "jest-message-util@30.2.0",
+        "jest-message-util",
         "jest-resolve",
         "jest-runtime",
-        "jest-util@30.2.0",
+        "jest-util",
         "jest-watcher",
         "jest-worker",
         "p-limit@3.1.0",
@@ -1727,7 +1643,7 @@
         "@jest/source-map",
         "@jest/test-result",
         "@jest/transform",
-        "@jest/types@30.2.0",
+        "@jest/types",
         "@types/node",
         "chalk",
         "cjs-module-lexer",
@@ -1735,12 +1651,12 @@
         "glob@10.5.0",
         "graceful-fs",
         "jest-haste-map",
-        "jest-message-util@30.2.0",
-        "jest-mock@30.2.0",
-        "jest-regex-util@30.0.1",
+        "jest-message-util",
+        "jest-mock",
+        "jest-regex-util",
         "jest-resolve",
         "jest-snapshot",
-        "jest-util@30.2.0",
+        "jest-util",
         "slash",
         "strip-bom"
       ]
@@ -1753,19 +1669,19 @@
         "@babel/plugin-syntax-jsx",
         "@babel/plugin-syntax-typescript",
         "@babel/types",
-        "@jest/expect-utils@30.2.0",
+        "@jest/expect-utils",
         "@jest/get-type",
         "@jest/snapshot-utils",
         "@jest/transform",
-        "@jest/types@30.2.0",
+        "@jest/types",
         "babel-preset-current-node-syntax",
         "chalk",
-        "expect@30.2.0",
+        "expect",
         "graceful-fs",
-        "jest-diff@30.2.0",
-        "jest-matcher-utils@30.2.0",
-        "jest-message-util@30.2.0",
-        "jest-util@30.2.0",
+        "jest-diff",
+        "jest-matcher-utils",
+        "jest-message-util",
+        "jest-util",
         "pretty-format@30.2.0",
         "semver@7.8.5",
         "synckit"
@@ -1774,18 +1690,7 @@
     "jest-util@30.2.0": {
       "integrity": "sha512-QKNsM0o3Xe6ISQU869e+DhG+4CK/48aHYdJZGlFQVTjnbvgpcKyxpzk29fGiO7i/J8VENZ+d2iGnSsvmuHywlA==",
       "dependencies": [
-        "@jest/types@30.2.0",
-        "@types/node",
-        "chalk",
-        "ci-info",
-        "graceful-fs",
-        "picomatch@4.0.5"
-      ]
-    },
-    "jest-util@30.4.1": {
-      "integrity": "sha512-vjQb1sACEiv13DKJMDToJpzVW0joCsIQrmbg0fi7CyOOt+g9jTuQl2A216pWRBYhOVt53XbL/2LbMKg1BECWOw==",
-      "dependencies": [
-        "@jest/types@30.4.1",
+        "@jest/types",
         "@types/node",
         "chalk",
         "ci-info",
@@ -1797,7 +1702,7 @@
       "integrity": "sha512-FBGWi7dP2hpdi8nBoWxSsLvBFewKAg0+uSQwBaof4Y4DPgBabXgpSYC5/lR7VmnIlSpASmCi/ntRWPbv7089Pw==",
       "dependencies": [
         "@jest/get-type",
-        "@jest/types@30.2.0",
+        "@jest/types",
         "camelcase@6.3.0",
         "chalk",
         "leven",
@@ -1808,12 +1713,12 @@
       "integrity": "sha512-PYxa28dxJ9g777pGm/7PrbnMeA0Jr7osHP9bS7eJy9DuAjMgdGtxgf0uKMyoIsTWAkIbUW5hSDdJ3urmgXBqxg==",
       "dependencies": [
         "@jest/test-result",
-        "@jest/types@30.2.0",
+        "@jest/types",
         "@types/node",
         "ansi-escapes",
         "chalk",
         "emittery",
-        "jest-util@30.2.0",
+        "jest-util",
         "string-length"
       ]
     },
@@ -1822,16 +1727,16 @@
       "dependencies": [
         "@types/node",
         "@ungap/structured-clone",
-        "jest-util@30.2.0",
+        "jest-util",
         "merge-stream",
         "supports-color@8.1.1"
       ]
     },
-    "jest@30.2.0_@types+node@24.13.3_ts-node@10.9.2__@types+node@24.13.3__typescript@5.9.3": {
+    "jest@30.2.0_@types+node@24.13.3_ts-node@10.9.2": {
       "integrity": "sha512-F26gjC0yWN8uAA5m5Ss8ZQf5nDHWGlN/xWZIh8S5SRbsEKBovwZhxGd6LJlbZYxBgCYOtreSUyb8hpXyGC5O4A==",
       "dependencies": [
         "@jest/core",
-        "@jest/types@30.2.0",
+        "@jest/types",
         "import-local",
         "jest-cli"
       ],
@@ -2065,9 +1970,6 @@
         "react-is-19@npm:react-is@19.2.8"
       ]
     },
-    "proxy-from-env@2.1.0": {
-      "integrity": "sha512-cJ+oHTW1VAEa8cJslgmUZrc+sjRKgAKl3Zyse6+PV38hZe/V6Z14TbCuXcan9F9ghlz4QrFr2c92TNF82UkYHA=="
-    },
     "pure-rand@7.0.1": {
       "integrity": "sha512-oTUZM/NAZS8p7ANR3SHh30kXB+zK2r2BPcEn/awJIbOvq82WoMN4p62AWWp3Hhw50G0xMsw1mhIBLqHw64EcNQ=="
     },
@@ -2196,8 +2098,8 @@
         "@pkgr/core"
       ]
     },
-    "systeminformation@5.33.1": {
-      "integrity": "sha512-DEN6ICHk3Tk0Uf/hrAHh7xlt7iL5CJFBtPZinA0H62DrGG/KPKqq/Nzj6lCXPS4Ay/sf/14zNnk9LpqKzBIc+w==",
+    "systeminformation@5.33.34": {
+      "integrity": "sha512-BZiyKcaViToXdvv29HerUu0KMaT1oCv4Z4pX93W6ev3SRDvLEVYnVWVH7FIEb720lypG6fes7jElG1Wyfyk8QA==",
       "os": ["darwin", "linux", "win32", "freebsd", "openbsd", "netbsd", "sunos", "android"],
       "bin": true
     },
@@ -2218,7 +2120,7 @@
         "is-number"
       ]
     },
-    "ts-jest@29.4.12_@babel+core@7.29.7_jest@30.2.0__@types+node@24.13.3__ts-node@10.9.2___@types+node@24.13.3___typescript@5.9.3_typescript@5.9.3_@types+node@24.13.3_ts-node@10.9.2__@types+node@24.13.3__typescript@5.9.3": {
+    "ts-jest@29.4.12_@babel+core@7.29.7_jest@30.2.0_typescript@5.9.3_@types+node@24.13.3_ts-node@10.9.2": {
       "integrity": "sha512-Ov6ClY53Fflh6BGAnY2DlTq1hYDrTycz2PVTXBWFW2CU+9zrEqAp9fWdGXl42EXO5RLSFAcAZ2JFKbP+zBTFfw==",
       "dependencies": [
         "@babel/core",
@@ -2410,9 +2312,9 @@
         "npm:@types/axios@~0.9.36",
         "npm:@types/jest@30",
         "npm:@types/node@^24.10.1",
-        "npm:axios@^1.13.2",
+        "npm:axios@^1.22.0",
         "npm:jest@^30.2.0",
-        "npm:systeminformation@^5.27.11",
+        "npm:systeminformation@^5.33.34",
         "npm:ts-jest@^29.4.5",
         "npm:ts-node@^10.9.2",
         "npm:typescript@^5.9.3"
